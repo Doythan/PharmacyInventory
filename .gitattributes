@@ -1,0 +1,22 @@
+# 모든 텍스트 파일은 LF 고정
+* text eol=lf
+
+# 실행 스크립트: 윈도우 배치 파일만 CRLF 허용
+*.bat text eol=crlf
+
+# Gradle Wrapper Unix 실행 파일은 LF
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+
+# 바이너리 파일은 변환 금지
+*.jar binary
+*.war binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+
+# IDE 설정 파일(텍스트)이긴 하지만 굳이 변환할 필요 없음
+*.iml text eol=lf
